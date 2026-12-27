@@ -1,6 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=adabana-saki&fontSize=60&fontAlignY=35&animation=twinkling&desc=Backend%20Engineer%20|%20Bot%20Developer%20|%20AI%20Enthusiast&descAlignY=55&descSize=18" />
+<a href="https://github.com/adabana-saki/commitfolk"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/commitfolk/world-header.svg" alt="adabana-saki, every letter in a different craft"/></a>
+
+<a href="https://github.com/adabana-saki/commitfolk"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/commitfolk/world-graph.svg" alt="My year of commits, remade in nine crafts from around the world"/></a>
+
+**My year of commits, remade in nine crafts from around the world.** The green squares turn into stitches, tiles and loops, and gold marks the day I came back.<br/>
+草を世界の手仕事で描き直しました。&nbsp; **[Make yours with commitfolk →](https://github.com/adabana-saki/commitfolk)**
+
+<br/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Python+Developer+from+Japan+%F0%9F%87%AF%F0%9F%87%B5;Building+Bots+%26+Automation;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" /></a>
 
@@ -75,6 +82,11 @@ me = BackendEngineer()
 
 </div>
 
+<!-- ===== ALL STATS, FOLDED ===== -->
+<details>
+<summary><b>📊 GitHub stats, snake, 3D graph and metrics</b></summary>
+<br/>
+
 <!-- ===== GITHUB STATS ===== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" /> GitHub Stats
 
@@ -138,15 +150,6 @@ me = BackendEngineer()
 
 </div>
 
-<!-- ===== TROPHIES ===== -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="28" /> Trophies
-
-<div align="center">
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=adabana-saki&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
 <!-- ===== METRICS ===== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Metrics" width="28" /> Metrics
 
@@ -164,6 +167,8 @@ me = BackendEngineer()
 [![Profile Summary](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adabana-saki&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 </div>
+
+</details>
 
 <!-- ===== QIITA ===== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" alt="Qiita" width="28" /> Qiita
