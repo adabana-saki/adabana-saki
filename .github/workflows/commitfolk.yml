@@ -1,0 +1,16 @@
+name: commitfolk
+on:
+  schedule: [{ cron: "17 3 * * *" }]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/commitfolk.yml]
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: adabana-saki/commitfolk@v1
+        with:
+          craft: world
