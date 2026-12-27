@@ -19,4 +19,5 @@ jobs:
       - uses: adabana-saki/commit-toybox@v1
         with:
           lang: ja
+          hide: Vegetable-Recognition-And-Recipe-Recommender
           timezone: Asia/Tokyo
