@@ -18,6 +18,40 @@
 
 </div>
 
+<!-- ===== TOYBOX ===== -->
+## 🧸 おもちゃ箱 / Toybox
+
+<div align="center">
+
+<a href="https://github.com/adabana-saki/adabana-saki/blob/toybox/README.md"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/card.svg" alt="開発者トレカ"/></a>
+
+**クリックで遊べます。Play right here on GitHub.**
+
+<table>
+<tr><td width="50%" align="center"><a href="https://github.com/adabana-saki/adabana-saki/blob/toybox/reversi.md"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/reversi.svg" alt="AIと対局 / Reversi"/></a><br/><b>AIと対局 / Reversi</b></td><td width="50%" align="center"><a href="https://github.com/adabana-saki/adabana-saki/blob/toybox/maze.md"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/maze.svg" alt="この先ワナあり / Trap maze"/></a><br/><b>この先ワナあり / Trap maze</b></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/adabana-saki/adabana-saki/blob/toybox/canvas.md"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/canvas.svg" alt="みんなの絵 / Paint with us"/></a><br/><b>みんなの絵 / Paint with us</b></td><td width="50%" align="center"><a href="https://github.com/adabana-saki/adabana-saki/blob/toybox/letter.md"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/letter.svg" alt="今日のくずし字 / Old letter"/></a><br/><b>今日のくずし字 / Old letter</b></td></tr>
+</table>
+
+<details>
+<summary><b>🎁 残りのおもちゃも開ける / Open the rest</b></summary>
+<br/>
+
+<table>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/pet.svg" alt="育てるペット"/><br/><b>育てるペット</b></td><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/metro.svg" alt="ADA Lab 路線図"/><br/><b>ADA Lab 路線図</b></td></tr>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/weather.svg" alt="コミット天気図"/><br/><b>コミット天気図</b></td><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/city.svg" alt="夜の街"/><br/><b>夜の街</b></td></tr>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/strata.svg" alt="地層の断面図"/><br/><b>地層の断面図</b></td><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/receipt.svg" alt="レシート"/><br/><b>レシート</b></td></tr>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/lighthouse.svg" alt="モールス灯台"/><br/><b>モールス灯台</b></td><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/phone.svg" alt="黒電話"/><br/><b>黒電話</b></td></tr>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/badges.svg" alt="変なバッジ"/><br/><b>変なバッジ</b></td><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/fortune.svg" alt="GitHub占い"/><br/><b>GitHub占い</b></td></tr>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/sign.svg" alt="草に描く"/><br/><b>草に描く</b></td><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/graveyard.svg" alt="放置リポ霊園"/><br/><b>放置リポ霊園</b></td></tr>
+<tr><td width="50%" align="center"><img src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/wreath.svg" alt="CIのお悔やみ状"/><br/><b>CIのお悔やみ状</b></td></tr>
+</table>
+
+</details>
+
+**[自分の1匹をかえす / Hatch yours →](https://adabana-saki.github.io/commit-toybox/)** · [commit-toybox on GitHub](https://github.com/adabana-saki/commit-toybox)
+
+</div>
+
 <!-- ===== ABOUT ME ===== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="28" /> About Me
 
