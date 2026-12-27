@@ -1,23 +1,27 @@
 {
   "title": "ADA Lab 路線図",
   "lines": [
-    { "name": "本線", "color": "#d8432e", "stations": [
-      { "name": "ADA Lab", "status": "open", "note": "サイト" },
+    { "name": "アプリ線", "color": "#d8432e", "stations": [
       { "name": "adalab focus", "status": "open" },
       { "name": "adalab shield", "status": "open" },
-      { "name": "Sumio", "status": "open" }
+      { "name": "ナナシノコエ", "status": "open" },
+      { "name": "Sumio", "status": "open" },
+      { "name": "QRaft", "status": "open" }
     ] },
-    { "name": "新線", "color": "#2f7fd0", "stations": [
-      { "name": "ナナシノコエ", "status": "building" },
-      { "name": "Navi", "status": "review" },
-      { "name": "モールス", "status": "building" },
-      { "name": "くずし字ドリル", "status": "building" },
-      { "name": "Rem Bot", "status": "building" }
+    { "name": "ゲーム線", "color": "#8a5cc2", "stations": [
+      { "name": "この先ワナあり", "status": "open" },
+      { "name": "BoolShoot", "status": "open" },
+      { "name": "PuzzMe", "status": "open" }
     ] },
     { "name": "公開線", "color": "#2f9e5b", "stations": [
-      { "name": "Tetris", "status": "open" },
-      { "name": "commitfolk", "status": "open" },
-      { "name": "commit-toybox", "status": "open" }
+      { "name": "commit-toybox", "status": "open" },
+      { "name": "commitfolk", "status": "open" }
+    ] },
+    { "name": "新線", "color": "#2f7fd0", "stations": [
+      { "name": "Navi", "status": "review" },
+      { "name": "ポツ", "status": "building" },
+      { "name": "くずし字ドリル", "status": "building" },
+      { "name": "Rem Bot", "status": "building" }
     ] }
   ]
 }
