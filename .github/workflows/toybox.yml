@@ -1,0 +1,22 @@
+name: toybox
+on:
+  schedule: [{ cron: "41 3 * * *" }]
+  workflow_dispatch:
+  push: { paths: [.github/workflows/toybox.yml, .github/metro.json] }
+  issues: { types: [opened] }
+  workflow_run: { workflows: [commitfolk, Main, Generate Snake], types: [completed] }
+concurrency: { group: toybox }
+permissions:
+  contents: write
+  issues: write
+  actions: read
+jobs:
+  play:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'toybox:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: adabana-saki/commit-toybox@v1
+        with:
+          lang: ja
+          timezone: Asia/Tokyo
