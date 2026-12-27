@@ -5,7 +5,7 @@
 <a href="https://github.com/adabana-saki/commitfolk"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/commitfolk/world-graph.svg" alt="My year of commits, remade in nine crafts from around the world"/></a>
 
 **My year of commits, remade in nine crafts from around the world.** The green squares turn into stitches, tiles and loops, and gold marks the day I came back.<br/>
-草を世界の手仕事で描き直しました。&nbsp; **[Make yours with commitfolk →](https://github.com/adabana-saki/commitfolk)**
+草を世界の手仕事で描き直しました。&nbsp; **[See yours →](https://adabana-saki.github.io/commitfolk/)** · [commitfolk on GitHub](https://github.com/adabana-saki/commitfolk)
 
 <br/>
 
