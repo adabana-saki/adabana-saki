@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://adalabtech.com"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/cards/neon/hero.svg" alt="Adabana Saki. ADA Lab. Small apps, browser games and odd tools, shipped."/></a>
+<a href="https://adalabtech.com"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/cards/neon/hero.svg" alt="Adabana Saki. ADA Lab. Apps, games and odd tools, shipped."/></a>
 
 <a href="https://adalabtech.com"><img src="https://img.shields.io/badge/ADA_Lab-adalabtech.com-22d3ee?style=flat-square&labelColor=0a0e1a" alt="ADA Lab"/></a>
 <a href="https://x.com/adasaki_159tech"><img src="https://img.shields.io/badge/X-@adasaki__159tech-e8f4ff?style=flat-square&labelColor=0a0e1a&logo=x" alt="X"/></a>
