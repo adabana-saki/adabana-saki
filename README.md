@@ -2,9 +2,7 @@
 
 <a href="https://adalabtech.com"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/toybox/cards/neon/hero.svg" alt="Adabana Saki. ADA Lab. Apps, games and odd tools, shipped."/></a>
 
-<a href="https://adalabtech.com"><img src="https://img.shields.io/badge/ADA_Lab-adalabtech.com-22d3ee?style=flat-square&labelColor=0a0e1a" alt="ADA Lab"/></a>
-<a href="https://x.com/adasaki_159tech"><img src="https://img.shields.io/badge/X-@adasaki__159tech-e8f4ff?style=flat-square&labelColor=0a0e1a&logo=x" alt="X"/></a>
-<a href="https://qiita.com/adabana-saki"><img src="https://img.shields.io/badge/Qiita-adabana--saki-a3e635?style=flat-square&labelColor=0a0e1a" alt="Qiita"/></a>
+<b><a href="https://adalabtech.com">ADA Lab</a></b> &nbsp;·&nbsp; <a href="https://x.com/adasaki_159tech">X</a> &nbsp;·&nbsp; <a href="https://qiita.com/adabana-saki">Qiita</a> &nbsp;·&nbsp; <a href="https://adalabtech.com/games">Games</a>
 
 </div>
 
