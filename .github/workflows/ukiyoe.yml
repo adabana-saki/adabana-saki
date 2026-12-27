@@ -1,0 +1,16 @@
+name: ukiyoe
+on:
+  schedule: [{ cron: "37 4 * * *" }]
+  workflow_dispatch:
+  push: { paths: [.github/workflows/ukiyoe.yml] }
+permissions:
+  contents: write
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: adabana-saki/git-ukiyoe@v1
+        with:
+          lang: ja
+          timezone: Asia/Tokyo
+          name: Adabana Saki
