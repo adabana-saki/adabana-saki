@@ -6,6 +6,10 @@
 
 </div>
 
+<a href="https://adabana-saki.github.io/git-kintsugi/?user=adabana-saki&lang=ja"><img width="100%" src="https://raw.githubusercontent.com/adabana-saki/adabana-saki/kintsugi/kintsugi.svg" alt="金で継いだ、私の1年の茶碗。138日の休みが、いちばん長い金の継ぎ目になっている"/></a>
+
+<div align="center"><sub>この1年の茶碗です。休んだ期間はひびになり、金で継いであります。<b><a href="https://adabana-saki.github.io/git-kintsugi/?lang=ja">自分の茶碗を作る / Make yours →</a></b> · <a href="https://github.com/adabana-saki/git-kintsugi">git-kintsugi</a></sub></div>
+
 困ったら、まず自分で作ってみる人です。アプリ、ブラウザゲーム、変な道具を作って、ちゃんと公開まで持っていきます。<br/>
 I build small things I wanted myself, and I ship them. Everything below is drawn from real activity, once a day.
 
